@@ -1,0 +1,17 @@
+[project]
+name = "algorithm-problems"
+version = "0.1.0"
+description = "Ejercicios de entrevistas (LeetCode) resueltos en Python con CPH"
+requires-python = ">=3.15"
+dependencies = []
+
+[dependency-groups]
+dev = ["ruff"]
+
+[tool.uv]
+package = false
+
+[tool.ruff.lint]
+extend-select = ["I", "UP", "B"]
+# El template importa de más y usa List/Optional porque así vienen las firmas de LeetCode.
+ignore = ["F401", "F403", "F405", "UP006", "UP035", "UP045"]
