@@ -35,3 +35,20 @@ class Solution:
             alternately_string = alternately_string + word1[i] + word2[i]
         alternately_string = alternately_string + word1[len_lower:] + word2[len_lower:]
         return alternately_string
+
+
+# Best Solution
+"""
+Time O(n + m)
+Memory O(n + m)
+class Solution:
+    def mergeAlternately(self, word1: str, word2: str) -> str:
+        parts = []
+        len_lower = min(len(word1), len(word2))
+        for i in range(len_lower):
+            parts.append(word1[i])
+            parts.append(word2[i])
+        parts.append(word1[len_lower:])
+        parts.append(word2[len_lower:])
+        return "".join(parts)
+"""
