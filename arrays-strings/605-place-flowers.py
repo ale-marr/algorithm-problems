@@ -18,6 +18,9 @@ Output: false
 """
 
 
+# First solution
+# Time O(m)
+# Memory O(1)
 class Solution:
     def canPlaceFlowers(self, flowerbed: list[int], n: int) -> bool:
         for i in range(len(flowerbed)):
